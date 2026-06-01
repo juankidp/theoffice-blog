@@ -1,0 +1,150 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: 'typewriter'; 
+    src: url('../fuentes/AmericanTypewriter.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fdde89;
+    color: #333333;
+    line-height: 1.6;
+}
+
+h1 {
+    font-family: 'typewriter', Courier, monospace;
+    font-size: 32px;
+    color: #333;
+
+}
+
+
+.cabecera-principal {
+
+    background-image: linear-gradient(rgba(255, 255, 255, 0.3)), 
+                      url('../imagenes/bannermichael.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 150px; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+    
+}
+
+.imagen-logo {
+    max-height: 100px;
+    width: auto;
+    display: block;
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+}
+
+.main-nav li {
+    margin-left: 20px;
+}
+
+.main-nav a {
+    color: rgb(233, 151, 28);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+}
+
+
+.main-nav a:hover{
+    background-color: #a17e1c;
+    border-radius: 4px;
+}
+
+
+
+
+
+.contenedor {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #ffffff;
+}
+
+
+.introduccion {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+.contenido-grid, .lista-personajes {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr; 
+    gap: 20px;
+}
+
+.tarjeta, .tarjeta-personaje, .item-episodio {
+    border: 1px solid #dddddd;
+    padding: 15px;
+    background: #ffffff;
+
+
+}
+
+.tarjeta-informacion  {
+    border: 1px solid #dddddd;
+    padding: 15px;
+    background: #ffffff;
+    height: 200px;
+}
+
+.tarjeta img, .foto-bn {
+    width: 100%;
+    height: auto;
+    filter: grayscale(100%);
+    margin-bottom: 10px;
+}
+
+.frase-famosa {
+    margin-top: 15px;
+    font-style: italic;
+    border-left: 3px solid #0056b3;
+    padding-left: 10px;
+}
+
+.pie-pagina {
+    text-align: center;
+    padding: 20px;
+    background: #333333;
+    color: white;
+    margin-top: 40px;
+}
+
+/* DISEÑO RESPONSIVE */
+@media (max-width: 800px) {
+    .contenido-grid, .lista-personajes {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    .cabecera-principal {
+        flex-direction: column;
+    }
+    .main-nav ul {
+        margin-top: 15px;
+    }
+    .contenido-grid, .lista-personajes {
+        grid-template-columns: 1fr;
+    }
+}
